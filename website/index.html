@@ -10,6 +10,9 @@
   <script defer src="js/app.js"></script>
 </head>
 <body>
+  <!-- ===== CANVAS PARTICLES ===== -->
+  <canvas id="particleCanvas"></canvas>
+  <div class="scanline"></div>
   <!-- ===== PCB BACKGROUND ===== -->
   <div class="pcb-bg"></div>
   <div class="pcb-signal"></div>
@@ -35,6 +38,10 @@
 
   <!-- ===== HERO ===== -->
   <section class="hero">
+    <div class="hero-corner tl">[ SYS::INIT ]</div>
+    <div class="hero-corner tr">[ HW::PORTFOLIO ]</div>
+    <div class="hero-corner bl">[ v2.0 ]</div>
+    <div class="hero-corner br">[ 2026 ]</div>
 
     <div class="hero-content">
       <div class="hero-badge">Embedded Hardware Engineer</div>
@@ -86,12 +93,19 @@
           </circle>
         </svg>
       </div>
-      <div class="scroll-line"></div>
+      <div class="scroll-wave">
+        <svg viewBox="0 0 100 28" fill="none">
+          <path class="divider-line" d="M0 14 Q12.5 4 25 14 T50 14 T75 14 T100 14" stroke="var(--trace-green)" stroke-width="1.5" fill="none"/>
+          <circle cx="25" cy="14" r="2" fill="var(--trace-green)" opacity="0.5">
+            <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/>
+          </circle>
+        </svg>
+      </div>
     </div>
   </section>
 
   <!-- ===== RESUME ===== -->
-  <section class="resume-section" id="resume">
+  <section class="resume-section reveal" id="resume">
     <div class="resume-grid">
       <!-- Sidebar -->
       <div class="resume-sidebar">
@@ -231,7 +245,7 @@
   </div>
 
   <!-- ===== PROJECTS ===== -->
-  <section class="section" id="projects">
+  <section class="section reveal" id="projects">
     <div class="section-header">
       <div class="section-label">Portfolio</div>
       <h2 class="section-title">硬件项目作品集</h2>
@@ -258,7 +272,7 @@
   </div>
 
   <!-- ===== STATS ===== -->
-  <section class="stats-section" id="stats">
+  <section class="stats-section reveal" id="stats">
     <div class="stats-grid">
       <div class="stat-item" id="statProjects">
         <div class="stat-number">0</div>
