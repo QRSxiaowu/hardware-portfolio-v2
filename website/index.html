@@ -1,0 +1,310 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>吴学纯 | 嵌入式硬件工程师</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#x1F50C;</text></svg>">
+  <script src="js/projects-data.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <!-- ===== PCB BACKGROUND ===== -->
+  <div class="pcb-bg"></div>
+  <div class="pcb-signal"></div>
+
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">&#x2699;</span>
+        <span>吴学纯&nbsp;·&nbsp;硬件作品集</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="header-nav" id="headerNav">
+        <a href="#resume">个人简历</a>
+        <a href="#projects">项目作品</a>
+        <a href="#stats">数据统计</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+
+    <div class="hero-content">
+      <div class="hero-badge">Embedded Hardware Engineer</div>
+      <h1 class="hero-title"><span class="gradient-text">吴学纯</span><br><span class="gradient-text">嵌入式硬件工程师</span></h1>
+      <p class="hero-subtitle">
+        从原理图设计到PCB Layout，从嵌入式开发到产品量产<br>
+        独立完成硬件搭建 + 软件实现的完整项目交付
+      </p>
+      <p class="hero-desc">
+        桂林航天工业学院 · 电子信息工程 · 本科<br>
+        2年嵌入式开发经验 · 21+ 硬件项目实战 · 中共党员
+      </p>
+      <div class="hero-cta">
+        <a href="#resume" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          查看简历
+        </a>
+        <a href="#projects" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          浏览项目
+        </a>
+        <a href="mailto:642722076@qq.com" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          联系我
+        </a>
+      </div>
+      <div class="hero-skills">
+        <span class="skill-tag">Altium Designer</span>
+        <span class="skill-tag">嘉立创EDA</span>
+        <span class="skill-tag">PCB Layout</span>
+        <span class="skill-tag">原理图设计</span>
+        <span class="skill-tag">LuatOS</span>
+        <span class="skill-tag">STM32</span>
+        <span class="skill-tag">ESP32</span>
+        <span class="skill-tag">4G / LTE</span>
+        <span class="skill-tag">RTK 定位</span>
+        <span class="skill-tag">C / C++</span>
+        <span class="skill-tag">Lua</span>
+        <span class="skill-tag">MQTT</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-wave">
+        <svg viewBox="0 0 80 24" fill="none">
+          <path class="divider-line" d="M0 12 Q10 4 20 12 T40 12 T60 12 T80 12" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <circle cx="20" cy="12" r="1.5" fill="currentColor" opacity="0.3">
+            <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+          </circle>
+        </svg>
+      </div>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section class="resume-section" id="resume">
+    <div class="resume-grid">
+      <!-- Sidebar -->
+      <div class="resume-sidebar">
+        <div class="resume-avatar">吴</div>
+        <div class="resume-name">吴学纯</div>
+        <div class="resume-title">嵌入式硬件工程师</div>
+        <div class="resume-divider"></div>
+
+        <div class="resume-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>广西 · 来宾</span>
+        </div>
+        <div class="resume-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>642722076@qq.com</span>
+        </div>
+        <div class="resume-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          <span><strong>19976023301</strong></span>
+        </div>
+        <div class="resume-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10 5 10-5"/><path d="M6 12v5c6 3 10 0 12-5"/></svg>
+          <span>桂林航天工业学院 · 本科</span>
+        </div>
+        <div class="resume-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>26岁 · 男 · 中共党员</span>
+        </div>
+
+        <div class="resume-divider"></div>
+        <div style="font-size:0.85rem;font-weight:600;margin-bottom:12px;">专业技能</div>
+        <div class="resume-tags">
+          <span class="resume-tag highlight">Altium Designer</span>
+          <span class="resume-tag highlight">嘉立创EDA</span>
+          <span class="resume-tag highlight">PCB Layout</span>
+          <span class="resume-tag highlight">LuatOS</span>
+          <span class="resume-tag">C / C++</span>
+          <span class="resume-tag">Lua</span>
+          <span class="resume-tag">STM32</span>
+          <span class="resume-tag">ESP32</span>
+          <span class="resume-tag">Arduino</span>
+          <span class="resume-tag">QT</span>
+          <span class="resume-tag">CubeMX/CubeIDE</span>
+          <span class="resume-tag">Keil</span>
+          <span class="resume-tag">Multisim</span>
+          <span class="resume-tag">Proteus</span>
+          <span class="resume-tag">MQTT</span>
+          <span class="resume-tag">4G/WiFi/LoRa</span>
+          <span class="resume-tag">RTK定位</span>
+          <span class="resume-tag">RFID</span>
+          <span class="resume-tag">GPS/北斗</span>
+        </div>
+      </div>
+
+      <!-- Main Resume -->
+      <div class="resume-main">
+
+        <!-- 工作经历 -->
+        <div class="resume-block">
+          <div class="resume-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+            工作经历
+          </div>
+          <div class="resume-job-header">
+            <span class="resume-job-title">嵌入式工程师</span>
+            <span class="resume-job-date">2023.9 - 至今</span>
+          </div>
+          <div class="resume-job-company">广西代达科技有限公司</div>
+          <div class="resume-desc">
+            负责4G/WiFi/LoRa/蓝牙等无线通讯项目开发，从需求分析到确定核心框架，独立完成产品硬件设计和软件设计，再到产品硬件调试和功能测试验证，并为产品实际应用和安装提供技术支持。整个项目全流程独立推进和完成。
+          </div>
+        </div>
+
+        <!-- 项目经验 -->
+        <div class="resume-block">
+          <div class="resume-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            项目经验
+          </div>
+
+          <div class="resume-project-item">
+            <div class="resume-project-name">4G无线声光灯报警系统</div>
+            <div class="resume-project-desc">
+              基于Air724UG、Air780EPM模组，使用LuatOS二次开发平台、Lua5.3开发。工业级4G无线报警系统，专注于油罐液位监测场景，实现液位数据实时采集、多类型报警触发（声光/远程）、设备远程管控及OTA升级。支持1-4号储罐独立监测。
+            </div>
+          </div>
+
+          <div class="resume-project-item">
+            <div class="resume-project-name">4G船舶智能控制系统</div>
+            <div class="resume-project-desc">
+              基于Air8000模组，LuatOS + Lua5.3开发。适用于共享船舶租赁、水上活动管理。RFID刷卡识别开启船舶供电并播报音频，通过MQTT上报状态实现远程控制；支持TTS/MP3实时下发音频，集成GPS/北斗定位，根据船舶状态自动切换位置上报频率。
+            </div>
+          </div>
+
+          <div class="resume-project-item">
+            <div class="resume-project-name">车载智能监测终端 / 边坡智能监测终端</div>
+            <div class="resume-project-desc">
+              基于Air780E模组，LuatOS平台。支持外部/锂电池双供电，集成太阳能充电系统。定位采用RTK差分技术（厘米级1-2cm精度）。集成4G/WiFi通信、GNSS定位和倾角传感器，通过MQTT与服务器交互，支持远程监控、参数配置和固件升级。
+            </div>
+          </div>
+
+          <div class="resume-project-item">
+            <div class="resume-project-name">物流智能监测定位器</div>
+            <div class="resume-project-desc">
+              基于Air780EG，LuatOS + Lua5.3开发。支持外部供电及锂电池供电，集成4G无线通信、锂电池充电管理及GPS定位功能，搭载温湿度传感器、姿态传感器、光敏传感器，通过MQTT实时监控物流状态。
+            </div>
+          </div>
+        </div>
+
+        <!-- 自我评价 -->
+        <div class="resume-block">
+          <div class="resume-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            自我评价
+          </div>
+          <div class="resume-eval">
+            <p>
+              作为一名嵌入式工程师，我具备2年扎实的专业技能与丰富的实践经验。能独立完成产品从硬件搭建到软件实现的全流程工作——无论是原理图绘制、PCB设计，还是软件功能开发，都能在短期内从方案设计到产品上线独立推进和完成。
+            </p>
+            <br>
+            <p>
+              <strong>软件方面：</strong>熟悉Lua、C/C++、STM32、ESP32、Arduino、QT等，编程规范，代码框架清晰。<br>
+              <strong>硬件方面：</strong>擅长消费类电子产品2-4层板设计（线宽/线距4mil起），熟悉原理图设计、PCB封装制作、元器件选型等PCB设计全流程，布局布线美观规范，具备EMC基础设计能力。<br>
+              <strong>综合素质：</strong>学年成绩班级前3名，年级前10%，连续两年评优秀团员、优秀共青团干部，按期转正为中共党员。耐心负责，项目经验丰富，具备良好组织协调和沟通能力。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider">
+    <svg viewBox="0 0 200 40" preserveAspectRatio="none">
+      <path class="divider-line" d="M0 30 Q25 10 50 30 T100 30 T150 30 T200 30" stroke="var(--trace-green)" stroke-width="1" fill="none" opacity="0.3"/>
+      <path class="divider-line" d="M0 20 Q25 40 50 20 T100 20 T150 20 T200 20" stroke="var(--trace-blue)" stroke-width="0.8" fill="none" opacity="0.2"/>
+    </svg>
+  </div>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="section-header">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">硬件项目作品集</h2>
+      <p class="section-desc">
+        累计完成 <strong id="projectsCount">0</strong> 个硬件项目，涵盖 4G 通信、物联网、车载终端等领域
+      </p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">全部项目</button>
+      <button class="filter-btn" data-filter="JKD_2026_04_XX">JKD_2026_04_XX</button>
+      <button class="filter-btn" data-filter="WXC_my_work">WXC_my_work</button>
+      <button class="filter-btn" data-filter="ZHBD_2025_11-2026_03">ZHBD_2025_11-2026_03</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid"></div>
+  </section>
+
+  <div class="section-divider">
+    <svg viewBox="0 0 200 40" preserveAspectRatio="none">
+      <path class="divider-line" d="M0 30 Q25 10 50 30 T100 30 T150 30 T200 30" stroke="var(--trace-green)" stroke-width="1" fill="none" opacity="0.3"/>
+      <path class="divider-line" d="M0 20 Q25 40 50 20 T100 20 T150 20 T200 20" stroke="var(--trace-blue)" stroke-width="0.8" fill="none" opacity="0.2"/>
+    </svg>
+  </div>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-grid">
+      <div class="stat-item" id="statProjects">
+        <div class="stat-number">0</div>
+        <div class="stat-label">硬件项目</div>
+      </div>
+      <div class="stat-item" id="statPdfs">
+        <div class="stat-number">0</div>
+        <div class="stat-label">设计图纸</div>
+      </div>
+      <div class="stat-item" id="statImages">
+        <div class="stat-number">0</div>
+        <div class="stat-label">3D 预览图</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">自主设计</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="yearEl">2026</span> 吴学纯 &middot; 嵌入式硬件工程师 &middot; 642722076@qq.com &middot; 19976023301</p>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close">&times;</button>
+      <button class="lightbox-nav prev">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <img id="lightboxImg" src="" alt="Lightbox Image">
+      <button class="lightbox-nav next">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-container">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>
